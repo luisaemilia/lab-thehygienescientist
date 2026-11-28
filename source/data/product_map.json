@@ -1,0 +1,35 @@
+{
+ "switch": [
+  "surf",
+  [
+   "Rocía el trapo, no el apagador.",
+   "Spray the cloth, not the switch."
+  ]
+ ],
+ "faucet": [
+  "surf"
+ ],
+ "bowl": [
+  "pet"
+ ],
+ "toys": [
+  "pet",
+  [
+   "Enjuaga con agua lo que tu mascota se lleva a la boca.",
+   "Rinse with water anything your pet puts in its mouth."
+  ]
+ ],
+ "pbowls": [
+  "pet"
+ ],
+ "ptoys": [
+  "pet",
+  [
+   "Enjuaga con agua lo que el animal se lleva a la boca.",
+   "Rinse with water anything the animal puts in its mouth."
+  ]
+ ],
+ "cloths": [
+  "cloth"
+ ]
+}

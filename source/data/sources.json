@@ -1,0 +1,106 @@
+{
+ "1": {
+  "k": "mine",
+  "t": "Farhat NM, Javier L, et al. Role of feed water biodegradable substrate concentration on biofouling: biofilm characteristics, membrane performance and cleanability. Water Research 2019;150:1."
+ },
+ "2": {
+  "k": "mine",
+  "t": "Javier L, Farhat NM, Desmond P, et al. Biofouling control by phosphorus limitation strongly depends on the assimilable organic carbon concentration. Water Research 2020;183:116051.",
+  "u": "https://doi.org/10.1016/j.watres.2020.116051"
+ },
+ "3": {
+  "k": "mine",
+  "t": "Javier L, Pulido Beltran L, Vrouwenvelder JS, Farhat NM. Permeation increases biofilm development in nanofiltration membranes operated with varying feed water phosphorous concentrations. Membranes 2022;12(3):335.",
+  "u": "https://doi.org/10.3390/membranes12030335"
+ },
+ "4": {
+  "k": "mine",
+  "t": "Javier L, Farhat NM, Vrouwenvelder JS. Enhanced hydraulic cleanability of biofilms developed under a low phosphorus concentration in reverse osmosis membrane systems. Water Research X 2021;10:100085.",
+  "u": "https://doi.org/10.1016/j.wroa.2020.100085"
+ },
+ "5": {
+  "k": "mine",
+  "t": "Javier L, Pulido Beltran L, Kruithof J, Vrouwenvelder JS, Farhat NM. Phosphorus concentration in water affects the biofilm community and the produced amount of extracellular polymeric substances in reverse osmosis membrane systems. Membranes 2021;11(12):928.",
+  "u": "https://doi.org/10.3390/membranes11120928"
+ },
+ "6": {
+  "k": "j",
+  "t": "Cooper RA, Griffith CJ, Malik RE, Obee P, Looker N. Monitoring the effectiveness of cleaning in four British hospitals. American Journal of Infection Control 2007;35(5):338."
+ },
+ "7": {
+  "k": "j",
+  "t": "Griffith CJ, Cooper RA, Gilmore J, Davies C, Lewis M. An evaluation of hospital cleaning regimes and standards. Journal of Hospital Infection 2000;45(1):19.",
+  "u": "https://doi.org/10.1053/jhin.1999.0717"
+ },
+ "8": {
+  "k": "j",
+  "t": "Carling PC, Parry MM, Rupp ME, Po JL, Dick B, Von Beheren S. Improving cleaning of the environment surrounding patients in 36 acute care hospitals. Infection Control and Hospital Epidemiology 2008;29(11):1035.",
+  "n": [
+   "El Dr. Carling desarrolló el sistema de marcado fluorescente y tiene su patente.",
+   "Dr. Carling developed the fluorescent marking system and holds its patent."
+  ]
+ },
+ "9": {
+  "k": "j",
+  "t": "Ledwoch K, Dancer SJ, Otter JA, et al. Beware biofilm! Dry biofilms containing bacterial pathogens on multiple healthcare surfaces; a multicentre study. Journal of Hospital Infection 2018;100(3):e47.",
+  "u": "https://doi.org/10.1016/j.jhin.2018.06.028"
+ },
+ "10": {
+  "k": "j",
+  "t": "Carling PC, Herwaldt LA. The Iowa Disinfection Cleaning Project: opportunities, successes, and challenges of a structured intervention program in 56 hospitals. Infection Control and Hospital Epidemiology 2017;38:960.",
+  "u": "https://doi.org/10.1017/ice.2017.109",
+  "n": [
+   "Misma nota de patente que la fuente 8.",
+   "Same patent note as source 8."
+  ]
+ },
+ "11": {
+  "k": "org",
+  "t": "NSF International. 2011 Household Germ Study: 22 families, 30 household items.",
+  "n": [
+   "Estudio de organización, no publicado en revista.",
+   "Organization study, not published in a journal."
+  ]
+ },
+ "12": {
+  "k": "j",
+  "t": "Jacksch S, Zohra H, Weide M, Schnell S, Egert M. Cultivation based quantification and identification of bacteria at two hygienic key sites of domestic washing machines. Microorganisms 2021;9(5):905.",
+  "u": "https://doi.org/10.3390/microorganisms9050905",
+  "n": [
+   "Escrito junto con investigadores de Henkel, fabricante de detergentes.",
+   "Coauthored with researchers from Henkel, a detergent maker."
+  ]
+ },
+ "13": {
+  "k": "j",
+  "t": "Feazel LM, Baumgartner LK, Peterson KL, Frank DN, Harris JK, Pace NR. Opportunistic pathogens enriched in showerhead biofilms. PNAS 2009;106(38):16393.",
+  "u": "https://doi.org/10.1073/pnas.0908446106"
+ },
+ "14": {
+  "k": "j",
+  "t": "Almanza BA, Kirsch K, Kline SF, Sirsat S, Stroia O, Choi JK, Neal J. How clean are hotel rooms? Part I: Visual observations vs. microbiological contamination. Journal of Environmental Health 2015;78(1):8.",
+  "u": "https://pubmed.ncbi.nlm.nih.gov/26427262/"
+ },
+ "15": {
+  "k": "j",
+  "t": "Beiza AA, Sirsat SA. Enhanced hotel room cleaning: environmental microbiological sampling investigation in a midscale hotel property. Journal of Environmental Health, March 2025.",
+  "u": "https://www.jeh.neha.org/article/133831.pdf"
+ },
+ "16": {
+  "k": "conf",
+  "t": "Vaglenov K, Barbaree J, Auburn University. Survival of bacteria on aircraft cabin materials. 2014 General Meeting of the American Society for Microbiology, abstract 2283.",
+  "n": [
+   "Prueba de laboratorio presentada en congreso. Sin revisión por pares.",
+   "Lab test presented at a conference. Not peer reviewed."
+  ]
+ },
+ "17": {
+  "k": "j",
+  "t": "Carling PC, Parry MF, Von Beheren SM. Identifying opportunities to enhance environmental cleaning in 23 acute care hospitals. Infection Control and Hospital Epidemiology 2008;29(1):1.",
+  "u": "https://doi.org/10.1086/524329",
+  "n": [
+   "Misma nota de patente que la fuente 8.",
+   "Same patent note as source 8."
+  ]
+ }
+}

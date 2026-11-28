@@ -1,0 +1,243 @@
+{
+ "home": {
+  "name": [
+   "Tu casa",
+   "Your home"
+  ],
+  "rooms": [
+   [
+    20,
+    20,
+    240,
+    170,
+    [
+     "Baño",
+     "Bathroom"
+    ]
+   ],
+   [
+    280,
+    20,
+    300,
+    130,
+    [
+     "Lavandería",
+     "Laundry"
+    ]
+   ],
+   [
+    280,
+    170,
+    300,
+    190,
+    [
+     "Sala y recámaras",
+     "Living and bedrooms"
+    ]
+   ],
+   [
+    20,
+    210,
+    240,
+    150,
+    [
+     "Rincón de la mascota",
+     "Pet corner"
+    ]
+   ]
+  ],
+  "props": "<rect class=\"prop\" x=\"96\" y=\"36\" width=\"64\" height=\"34\" rx=\"8\"/><rect class=\"prop\" x=\"176\" y=\"92\" width=\"72\" height=\"86\" rx=\"6\"/><circle class=\"prop\" cx=\"232\" cy=\"162\" r=\"5\"/><rect class=\"prop\" x=\"310\" y=\"32\" width=\"86\" height=\"84\" rx=\"8\"/><circle class=\"prop\" cx=\"353\" cy=\"82\" r=\"24\"/><rect class=\"prop\" x=\"436\" y=\"32\" width=\"88\" height=\"84\" rx=\"8\"/><circle class=\"prop\" cx=\"480\" cy=\"76\" r=\"28\"/><circle class=\"prop\" cx=\"480\" cy=\"76\" r=\"19\"/><rect class=\"prop\" x=\"430\" y=\"196\" width=\"130\" height=\"66\" rx=\"8\"/><rect class=\"prop\" x=\"330\" y=\"268\" width=\"150\" height=\"42\" rx=\"14\"/><ellipse class=\"prop\" cx=\"140\" cy=\"288\" rx=\"92\" ry=\"34\"/>",
+  "spots": [
+   "holder",
+   "faucet",
+   "shower",
+   "drawer",
+   "seal",
+   "switch",
+   "bowl",
+   "toys"
+  ]
+ },
+ "hotel": {
+  "name": [
+   "Hotel",
+   "Hotel"
+  ],
+  "rooms": [
+   [
+    20,
+    20,
+    140,
+    340,
+    [
+     "Pasillo",
+     "Corridor"
+    ]
+   ],
+   [
+    180,
+    20,
+    400,
+    200,
+    [
+     "Habitación",
+     "Guest room"
+    ]
+   ],
+   [
+    180,
+    240,
+    400,
+    120,
+    [
+     "Baño",
+     "Bathroom"
+    ]
+   ]
+  ],
+  "props": "<rect class=\"prop\" x=\"50\" y=\"92\" width=\"80\" height=\"150\" rx=\"8\"/><circle class=\"prop\" cx=\"62\" cy=\"254\" r=\"8\"/><circle class=\"prop\" cx=\"118\" cy=\"254\" r=\"8\"/><rect class=\"prop\" x=\"366\" y=\"50\" width=\"190\" height=\"130\" rx=\"8\"/><rect class=\"prop\" x=\"310\" y=\"50\" width=\"42\" height=\"42\" rx=\"4\"/><rect class=\"prop\" x=\"218\" y=\"270\" width=\"96\" height=\"42\" rx=\"10\"/><ellipse class=\"prop\" cx=\"470\" cy=\"300\" rx=\"30\" ry=\"22\"/>",
+  "spots": [
+   "cart",
+   "cloths",
+   "hswitch",
+   "night",
+   "hbath"
+  ]
+ },
+ "air": {
+  "name": [
+   "Aviación",
+   "Aviation"
+  ],
+  "rooms": [
+   [
+    20,
+    96,
+    560,
+    190,
+    [
+     "Cabina",
+     "Cabin"
+    ]
+   ],
+   [
+    494,
+    106,
+    74,
+    74,
+    [
+     "Baño",
+     "Lav"
+    ]
+   ]
+  ],
+  "rx": 70,
+  "props": "<rect class=\"prop\" x=\"110\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"110\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"110\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"110\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"110\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"110\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"165\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"220\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"275\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"330\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"385\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"118\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"142\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"166\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"208\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"232\" width=\"34\" height=\"18\" rx=\"4\"/><rect class=\"prop\" x=\"440\" y=\"256\" width=\"34\" height=\"18\" rx=\"4\"/>",
+  "spots": [
+   "pocket",
+   "arm",
+   "tray",
+   "lav"
+  ]
+ },
+ "fac": {
+  "name": [
+   "Edificios y oficinas",
+   "Facilities and offices"
+  ],
+  "rooms": [
+   [
+    20,
+    20,
+    340,
+    200,
+    [
+     "Oficina abierta",
+     "Open office"
+    ]
+   ],
+   [
+    380,
+    20,
+    200,
+    200,
+    [
+     "Sala de juntas",
+     "Meeting room"
+    ]
+   ],
+   [
+    20,
+    240,
+    240,
+    120,
+    [
+     "Baños",
+     "Restrooms"
+    ]
+   ],
+   [
+    280,
+    240,
+    300,
+    120,
+    [
+     "Área común",
+     "Common area"
+    ]
+   ]
+  ],
+  "props": "<rect class=\"prop\" x=\"60\" y=\"60\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"60\" y=\"140\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"155\" y=\"60\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"155\" y=\"140\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"250\" y=\"60\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"250\" y=\"140\" width=\"64\" height=\"34\" rx=\"4\"/><rect class=\"prop\" x=\"420\" y=\"80\" width=\"120\" height=\"70\" rx=\"30\"/><rect class=\"prop\" x=\"60\" y=\"282\" width=\"70\" height=\"36\" rx=\"8\"/><rect class=\"prop\" x=\"320\" y=\"290\" width=\"90\" height=\"40\" rx=\"6\"/>",
+  "spots": [
+   "handles",
+   "shared",
+   "sinkseat",
+   "uv"
+  ]
+ },
+ "pet": {
+  "name": [
+   "Cuidado de mascotas",
+   "Pet care"
+  ],
+  "rooms": [
+   [
+    20,
+    20,
+    200,
+    340,
+    [
+     "Recepción",
+     "Reception"
+    ]
+   ],
+   [
+    240,
+    20,
+    340,
+    160,
+    [
+     "Estancia",
+     "Kennels"
+    ]
+   ],
+   [
+    240,
+    200,
+    340,
+    160,
+    [
+     "Baño y estética",
+     "Wash and grooming"
+    ]
+   ]
+  ],
+  "props": "<rect class=\"prop\" x=\"50\" y=\"60\" width=\"130\" height=\"50\" rx=\"8\"/><rect class=\"prop\" x=\"270\" y=\"50\" width=\"70\" height=\"100\" rx=\"6\"/><rect class=\"prop\" x=\"360\" y=\"50\" width=\"70\" height=\"100\" rx=\"6\"/><rect class=\"prop\" x=\"450\" y=\"50\" width=\"70\" height=\"100\" rx=\"6\"/><rect class=\"prop\" x=\"340\" y=\"240\" width=\"150\" height=\"80\" rx=\"20\"/>",
+  "spots": [
+   "pbowls",
+   "ptoys",
+   "wash",
+   "platch"
+  ]
+ }
+}

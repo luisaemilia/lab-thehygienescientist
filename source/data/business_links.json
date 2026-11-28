@@ -1,0 +1,18 @@
+{
+ "hotel": {
+  "mx": "https://wayakit.mx/pages/empresas",
+  "sa": "https://sa.wayakit.com/horeca-industry"
+ },
+ "air": {
+  "mx": "https://mx.wayakit.com/aviacion",
+  "sa": "https://sa.wayakit.com/transportation-industry"
+ },
+ "fac": {
+  "mx": "https://wayakit.mx/pages/empresas",
+  "sa": "https://sa.wayakit.com/facilitiesmanagement-industry"
+ },
+ "pet": {
+  "mx": "https://wayakit.mx/pages/empresas",
+  "sa": "https://sa.wayakit.com/contact"
+ }
+}

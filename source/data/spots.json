@@ -1,0 +1,564 @@
+{
+ "drawer": {
+  "x": 336,
+  "y": 46,
+  "t": [
+   1,
+   1,
+   0
+  ],
+  "fq": "w",
+  "min": 4,
+  "tags": [
+   "smell",
+   "mold"
+  ],
+  "es": {
+   "n": "Cajón del detergente",
+   "f": "Diez lavadoras de casa promediaron unas 21,000 bacterias por centímetro cuadrado, un área del tamaño de una uña. 22 de las 40 especies identificadas se clasifican como patógenos oportunistas [12].",
+   "d": "Saca el cajón por completo. Mira y talla el hueco que queda atrás. Déjalo abierto para que seque."
+  },
+  "en": {
+   "n": "Detergent drawer",
+   "f": "Ten home machines averaged about 21,000 bacteria per square centimeter, a patch the size of a fingernail. 22 of the 40 species identified are classed as opportunistic pathogens [12].",
+   "d": "Pull the drawer all the way out. Look at the chamber behind it and scrub it. Leave it open to dry."
+  }
+ },
+ "seal": {
+  "x": 480,
+  "y": 98,
+  "t": [
+   1,
+   1,
+   0
+  ],
+  "fq": "w",
+  "min": 3,
+  "tags": [
+   "smell",
+   "mold"
+  ],
+  "es": {
+   "n": "Empaque de la lavadora",
+   "f": "La parte baja del empaque, donde se junta el agua, tenía unas 280 veces más bacterias que la parte alta [12]. Si lavas y lavas y la ropa sigue oliendo, empieza por mirar aquí.",
+   "d": "Dobla el empaque de abajo, límpialo y sécalo. Deja la puerta abierta después de cada lavado."
+  },
+  "en": {
+   "n": "Washer door seal",
+   "f": "The bottom of the seal, where water pools, carried about 280 times more bacteria than the top [12]. If you wash and wash and the clothes still smell, start by looking here.",
+   "d": "Fold back the lower seal, wipe it and dry it. Leave the door open after each wash."
+  }
+ },
+ "shower": {
+  "x": 213,
+  "y": 133,
+  "t": [
+   1,
+   1,
+   0
+  ],
+  "fq": "m",
+  "min": 5,
+  "tags": [
+   "mold",
+   "unsure"
+  ],
+  "es": {
+   "n": "Regadera",
+   "f": "En 45 regaderas de nueve ciudades de Estados Unidos, algunas bacterias dentro de la biopelícula llegaron a niveles más de 100 veces mayores que en el agua que las alimentaba [13].",
+   "d": "Desenróscala y mira dentro de los orificios. Limpiar bien el interior es difícil. Mi solución práctica: cambiarla cada cierto tiempo."
+  },
+  "en": {
+   "n": "Showerhead",
+   "f": "In 45 showerheads across nine US cities, some bacteria inside the biofilm reached levels more than 100 times higher than in the water feeding them [13].",
+   "d": "Unscrew it and look inside the nozzles. Cleaning the inside well is hard. My practical fix: replace it on a schedule."
+  }
+ },
+ "holder": {
+  "x": 60,
+  "y": 60,
+  "t": [
+   1,
+   1,
+   0
+  ],
+  "fq": "w",
+  "min": 2,
+  "tags": [
+   "mold"
+  ],
+  "es": {
+   "n": "Vaso del cepillo de dientes",
+   "f": "Tercer lugar entre 30 objetos de la casa y lo más contaminado del baño. Hongos y levaduras en 64% de los vasos [11].",
+   "d": "Mira el fondo del vaso, no los lados. Lávalo y déjalo secar boca abajo."
+  },
+  "en": {
+   "n": "Toothbrush holder",
+   "f": "Third among 30 household items and the germiest spot in the bathroom. Yeast and mold in 64% of holders [11].",
+   "d": "Look at the bottom of the cup, not the sides. Wash it and let it dry upside down."
+  }
+ },
+ "faucet": {
+  "x": 140,
+  "y": 53,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "w",
+  "min": 2,
+  "tags": [
+   "hands"
+  ],
+  "es": {
+   "n": "Llave del lavabo",
+   "f": "27% de las llaves del baño tenían hongos y levaduras [11]. La base y la parte de atrás casi nunca reciben trapo.",
+   "d": "Talla la base y la parte de atrás de la llave. Seca al final."
+  },
+  "en": {
+   "n": "Bathroom faucet handle",
+   "f": "27% of bathroom faucet handles carried yeast and mold [11]. The base and the back rarely get the cloth.",
+   "d": "Scrub the base and the back of the handle. Dry it at the end."
+  }
+ },
+ "switch": {
+  "x": 296,
+  "y": 230,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "w",
+  "min": 3,
+  "tags": [
+   "hands"
+  ],
+  "es": {
+   "n": "Apagadores",
+   "f": "23% de los apagadores del baño tenían hongos y levaduras [11]. En cuartos de hotel, el apagador estuvo en la lista de superficies de mayor riesgo [14].",
+   "d": "Agrégalos a la lista. Trapo apenas húmedo, nunca chorreando, y seca."
+  },
+  "en": {
+   "n": "Light switches",
+   "f": "23% of bathroom light switches carried yeast and mold [11]. In hotel rooms, the light switch made the list of riskiest surfaces [14].",
+   "d": "Add them to the list. A barely damp cloth, never dripping, then dry."
+  }
+ },
+ "bowl": {
+  "x": 95,
+  "y": 282,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 2,
+  "pet": 1,
+  "tags": [
+   "smell",
+   "hands"
+  ],
+  "es": {
+   "n": "Plato de la mascota",
+   "f": "Cuarto lugar entre lo más contaminado de la casa. Hongos y levaduras en 45% de los platos [11].",
+   "d": "Pasa la yema del dedo por el fondo. Si está resbaloso, casi siempre es biopelícula. Lava con agua caliente y jabón. Seca por completo."
+  },
+  "en": {
+   "n": "Pet bowl",
+   "f": "Fourth among the germiest items in the home. Yeast and mold in 45% of bowls [11].",
+   "d": "Run a fingertip along the base. A slippery film there is usually biofilm. Wash with hot soapy water. Dry it fully."
+  }
+ },
+ "toys": {
+  "x": 185,
+  "y": 294,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "w",
+  "min": 5,
+  "pet": 1,
+  "tags": [
+   "smell"
+  ],
+  "es": {
+   "n": "Juguetes de la mascota",
+   "f": "Hongos y levaduras en 55% de los juguetes de mascota [11].",
+   "d": "Los de hule o plástico, con agua caliente y jabón. Los de tela, a la lavadora. Que sequen por completo antes de regresarlos."
+  },
+  "en": {
+   "n": "Pet toys",
+   "f": "Yeast and mold in 55% of pet toys [11].",
+   "d": "Rubber or plastic ones, hot soapy water. Fabric ones, into the washer. Let them dry fully before they go back."
+  }
+ },
+ "cart": {
+  "x": 90,
+  "y": 130,
+  "t": [
+   1,
+   1,
+   1
+  ],
+  "fq": "d",
+  "min": 3,
+  "es": {
+   "n": "Esponja y trapeador del carrito",
+   "f": "La inspección visual no predijo lo que encontraron las muestras. Entre los mayores riesgos estaban la esponja y el trapeador del carrito de limpieza [14].",
+   "d": "Audita el carrito antes que el cuarto. Esponjas y trapeadores cambiados por turno y secos al guardar."
+  },
+  "en": {
+   "n": "Cart sponge and mop",
+   "f": "Visual checks did not predict what the swabs found. Among the top hazards were the sponge and mop on the housekeeping cart [14].",
+   "d": "Audit the cart before the room. Sponges and mops changed every shift and stored dry."
+  }
+ },
+ "cloths": {
+  "x": 90,
+  "y": 205,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 2,
+  "es": {
+   "n": "Trapos entre cuartos",
+   "f": "Un estudio de 2025 midió varias superficies con conteos más altos después de limpiar que antes. Los autores apuntan a trapos contaminados [15].",
+   "d": "Un trapo por zona, cambiado entre cuartos. Código de color para que se vea a distancia."
+  },
+  "en": {
+   "n": "Cloths between rooms",
+   "f": "A 2025 study measured several surfaces with higher counts after cleaning than before. The authors point to contaminated cloths [15].",
+   "d": "One cloth per zone, changed between rooms. Color code them so it shows from a distance."
+  }
+ },
+ "hswitch": {
+  "x": 200,
+  "y": 200,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "es": {
+   "n": "Apagador de la entrada",
+   "f": "El apagador estuvo en la lista de superficies de mayor riesgo del cuarto [14].",
+   "d": "Punto fijo en tu ronda de marcas UV."
+  },
+  "en": {
+   "n": "Entry light switch",
+   "f": "The light switch made the list of riskiest surfaces in the room [14].",
+   "d": "A fixed point in your UV mark round."
+  }
+ },
+ "night": {
+  "x": 330,
+  "y": 70,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "es": {
+   "n": "Superficies del buró",
+   "f": "En las superficies del buró junto a la cama, los coliformes subieron después de la limpieza [15].",
+   "d": "Trapo limpio propio para la zona de cama. Es donde el huésped pone las manos."
+  },
+  "en": {
+   "n": "Nightstand surfaces",
+   "f": "On the nightstand surfaces next to the bed, coliform counts went up after cleaning [15].",
+   "d": "A clean cloth of its own for the bed area. It is where the guest puts their hands."
+  }
+ },
+ "hbath": {
+  "x": 265,
+  "y": 290,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 2,
+  "es": {
+   "n": "Lavabo, piso e inodoro",
+   "f": "El lavabo, el piso del baño y el inodoro estuvieron entre los riesgos microbianos señalados [14].",
+   "d": "Los trapos del baño nunca salen del baño."
+  },
+  "en": {
+   "n": "Sink, floor and toilet",
+   "f": "The sink, the bathroom floor and the toilet were among the microbial hazards flagged [14].",
+   "d": "Bathroom cloths never leave the bathroom."
+  }
+ },
+ "pocket": {
+  "x": 150,
+  "y": 150,
+  "t": [
+   0,
+   1,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "lab": 1,
+  "es": {
+   "n": "Bolsa del asiento",
+   "f": "En prueba de laboratorio, una bacteria sobrevivió hasta 7 días en la tela de la bolsa del asiento [16].",
+   "d": "Ponla en la lista de limpieza entre vuelos."
+  },
+  "en": {
+   "n": "Seat pocket",
+   "f": "In a lab test, one bacterium survived up to 7 days on seat pocket fabric [16].",
+   "d": "Put it on the turnaround checklist."
+  }
+ },
+ "arm": {
+  "x": 215,
+  "y": 235,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "lab": 1,
+  "es": {
+   "n": "Descansabrazos",
+   "f": "Hasta 4 días en el material del descansabrazos [16].",
+   "d": "Punto fijo de la ronda. Lo toca cada pasajero."
+  },
+  "en": {
+   "n": "Armrest",
+   "f": "Up to 4 days on armrest material [16].",
+   "d": "A fixed point in the round. Every passenger touches it."
+  }
+ },
+ "tray": {
+  "x": 290,
+  "y": 150,
+  "t": [
+   0,
+   1,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "lab": 1,
+  "es": {
+   "n": "Mesita",
+   "f": "Hasta 3 días en la mesita de plástico. En el mismo trabajo, las superficies duras pasaron más bacterias a la piel [16].",
+   "d": "Limpia las dos caras y el seguro. Sigue en la lista aunque se vea limpia."
+  },
+  "en": {
+   "n": "Tray table",
+   "f": "Up to 3 days on the plastic tray table. In the same work, hard surfaces passed more bacteria to skin [16].",
+   "d": "Wipe both faces and the latch. It stays on the list even when it looks clean."
+  }
+ },
+ "lav": {
+  "x": 531,
+  "y": 128,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "lab": 1,
+  "es": {
+   "n": "Botón del baño",
+   "f": "Hasta 2 días en el botón metálico del inodoro [16].",
+   "d": "Marca UV en el botón y en el seguro de la puerta."
+  },
+  "en": {
+   "n": "Lavatory flush button",
+   "f": "Up to 2 days on the metal toilet button [16].",
+   "d": "UV mark on the button and on the door lock."
+  }
+ },
+ "handles": {
+  "x": 360,
+  "y": 120,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "es": {
+   "n": "Manijas de puertas",
+   "f": "En 23 hospitales, las manijas de puertas se limpiaron en promedio menos de 30% de las veces [17].",
+   "d": "Primeras tres marcas UV de tu ronda."
+  },
+  "en": {
+   "n": "Door handles",
+   "f": "In 23 hospitals, door knobs were cleaned less than 30% of the time on average [17].",
+   "d": "The first three UV marks of your round."
+  }
+ },
+ "sinkseat": {
+  "x": 130,
+  "y": 300,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "ok": 1,
+  "es": {
+   "n": "Lavabos y asientos de inodoro",
+   "f": "En los mismos hospitales, lavabos y asientos de inodoro se limpiaron más de 75% de las veces [17]. Se limpia lo que se ve sucio.",
+   "d": "Aquí la rutina sí llega. Usa este punto como control en tu ronda."
+  },
+  "en": {
+   "n": "Sinks and toilet seats",
+   "f": "In the same hospitals, sinks and toilet seats were cleaned more than 75% of the time [17]. What looks dirty gets cleaned.",
+   "d": "The routine does reach here. Use this point as the control in your round."
+  }
+ },
+ "shared": {
+  "x": 180,
+  "y": 110,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "w",
+  "min": 2,
+  "es": {
+   "n": "Objetos compartidos",
+   "f": "95% de 61 objetos de uso diario que ya habían pasado limpieza profunda, de tres hospitales, tenían biopelícula seca [9].",
+   "d": "Entran a la lista con frecuencia fija, no cuando se ven sucios."
+  },
+  "en": {
+   "n": "Shared items",
+   "f": "95% of 61 everyday items that had already been deep cleaned, from three hospitals, carried dry biofilm [9].",
+   "d": "They go on the list at a fixed frequency, not when they look dirty."
+  }
+ },
+ "uv": {
+  "x": 430,
+  "y": 300,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "w",
+  "min": 10,
+  "ok": 1,
+  "es": {
+   "n": "Tu punto de medición",
+   "f": "Con marcas fluorescentes invisibles, 36 hospitales pasaron de 48% a 77% de superficies limpiadas al medir y dar retroalimentación al equipo [8].",
+   "d": "Diez marcas antes del turno, luz UV al final. Abre la pestaña Ronda."
+  },
+  "en": {
+   "n": "Your measuring point",
+   "f": "With invisible fluorescent marks, 36 hospitals went from 48% to 77% of surfaces cleaned once teams were measured and got feedback [8].",
+   "d": "Ten marks before the shift, UV light after. Open the Round tab."
+  }
+ },
+ "pbowls": {
+  "x": 320,
+  "y": 100,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 2,
+  "es": {
+   "n": "Platos",
+   "f": "Dato de casas: hongos y levaduras en 45% de los platos de mascota [11]. En un negocio, un plato puede servir a muchos animales en un día.",
+   "d": "Un solo uso entre animales hasta que se lave y seque por completo."
+  },
+  "en": {
+   "n": "Bowls",
+   "f": "Home data: yeast and mold in 45% of pet bowls [11]. In a business, one bowl can serve many animals in a day.",
+   "d": "Single use between animals until washed and fully dry."
+  }
+ },
+ "ptoys": {
+  "x": 480,
+  "y": 100,
+  "t": [
+   1,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 3,
+  "es": {
+   "n": "Juguetes compartidos",
+   "f": "Dato de casas: hongos y levaduras en 55% de los juguetes de mascota [11].",
+   "d": "Rotación: usado, lavado, seco. Nunca de un animal al siguiente."
+  },
+  "en": {
+   "n": "Shared toys",
+   "f": "Home data: yeast and mold in 55% of pet toys [11].",
+   "d": "Rotation: used, washed, dry. Never from one animal straight to the next."
+  }
+ },
+ "wash": {
+  "x": 410,
+  "y": 280,
+  "t": [
+   1,
+   1,
+   1
+  ],
+  "fq": "d",
+  "min": 4,
+  "rule": 1,
+  "es": {
+   "n": "Zona de baño y tapetes",
+   "f": "Húmeda, con rincones oscuros y por donde pasan todos los animales: tres respuestas que sí. Es mi regla práctica, no un estudio.",
+   "d": "Levanta tapetes y seca al cierre. Revisa drenajes con el tacto."
+  },
+  "en": {
+   "n": "Wash area and mats",
+   "f": "Wet, with dark corners, and every animal passes through: three yes answers. This is my rule of thumb, not a study.",
+   "d": "Lift the mats and dry at closing. Check drains by touch."
+  }
+ },
+ "platch": {
+  "x": 232,
+  "y": 190,
+  "t": [
+   0,
+   0,
+   1
+  ],
+  "fq": "d",
+  "min": 1,
+  "es": {
+   "n": "Manijas y pestillos",
+   "f": "Dato de hospitales: las manijas de puertas se limpiaron menos de 30% de las veces [17].",
+   "d": "Marcas UV en pestillos de jaulas y manijas."
+  },
+  "en": {
+   "n": "Handles and latches",
+   "f": "Hospital data: door knobs were cleaned less than 30% of the time [17].",
+   "d": "UV marks on kennel latches and handles."
+  }
+ }
+}
