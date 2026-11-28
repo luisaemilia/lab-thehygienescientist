@@ -17,55 +17,55 @@ EXTRA = json.loads((src/'data/extra_points.json').read_text(encoding='utf-8'))
 def font(fam, w, f):
     b = base64.b64encode((here/'fonts'/f).read_bytes()).decode()
     return f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2')}}"
-FONTS = ''.join([font('Bricolage',600,'bricolage-grotesque-latin-600-normal.woff2'),font('Bricolage',800,'bricolage-grotesque-latin-800-normal.woff2'),
+FONTS = ''.join([font('Bricolage',600,'geologica-latin-600-normal.woff2'),font('Bricolage',800,'geologica-latin-800-normal.woff2'),font('Tenor',400,'tenor-sans-latin-400-normal.woff2'),
   font('Caveat',600,'caveat-latin-600-normal.woff2'),font('Plex Mono',400,'ibm-plex-mono-latin-400-normal.woff2'),font('Plex Mono',600,'ibm-plex-mono-latin-600-normal.woff2'),
-  font('Plex',400,'ibm-plex-sans-latin-400-normal.woff2'),font('Plex',600,'ibm-plex-sans-latin-600-normal.woff2'),font('Plex',700,'ibm-plex-sans-latin-700-normal.woff2')])
+  font('Plex',400,'geist-sans-latin-400-normal.woff2'),font('Plex',600,'geist-sans-latin-600-normal.woff2'),font('Plex',700,'geist-sans-latin-700-normal.woff2')])
 
 CSS = FONTS + '''
 @page{size:%(size)s;margin:0}
 *{box-sizing:border-box}html,body{margin:0;padding:0}
-body{font-family:'Plex',sans-serif;font-size:9.8pt;line-height:1.4;color:#0f2a33;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Plex',sans-serif;font-size:9.8pt;line-height:1.4;color:#00425C;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{position:relative;width:%(w)s;min-height:calc(%(h)s - 1mm);padding:13mm 15mm 11mm 22mm;page-break-after:always;
- background-image:linear-gradient(rgba(18,128,139,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(18,128,139,.07) 1px,transparent 1px);background-size:6mm 6mm;background-color:#fbfdfc;display:flex;flex-direction:column}
+ background-image:linear-gradient(rgba(39,181,195,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(39,181,195,.07) 1px,transparent 1px);background-size:6mm 6mm;background-color:#fbfdfc;display:flex;flex-direction:column}
 .page:last-child{page-break-after:auto}
 .page>*{flex-shrink:0}
-.page::before{content:"";position:absolute;left:14mm;top:0;bottom:0;border-left:1.2pt solid rgba(236,92,48,.55)}
-.hole{position:absolute;left:5.5mm;width:5mm;height:5mm;border-radius:50%%;background:#e3e9e8;box-shadow:inset 0 1px 2px rgba(15,42,51,.25)}
-.hd{display:grid;grid-template-columns:1.6fr 1.3fr .5fr;gap:8mm;border-bottom:1.2pt solid #0f2a33;padding-bottom:2mm;margin-bottom:5mm}
-.hd span{display:block;font-family:'Plex Mono';font-size:6.4pt;letter-spacing:.14em;text-transform:uppercase;color:#237192}
+.page::before{content:"";position:absolute;left:14mm;top:0;bottom:0;border-left:1.2pt solid rgba(39,181,195,.55)}
+.hole{position:absolute;left:5.5mm;width:5mm;height:5mm;border-radius:50%%;background:#e3e9e8;box-shadow:inset 0 1px 2px rgba(0,66,92,.25)}
+.hd{display:grid;grid-template-columns:1.6fr 1.3fr .5fr;gap:8mm;border-bottom:1.2pt solid #00425C;padding-bottom:2mm;margin-bottom:5mm}
+.hd span{display:block;font-family:'Tenor';font-size:6.4pt;letter-spacing:.14em;text-transform:uppercase;color:#237192}
 .hd b{font-size:9pt;font-weight:700}
-.tape{display:inline-block;font-family:'Plex Mono';font-weight:600;font-size:7pt;letter-spacing:.12em;text-transform:uppercase;background:#f7da72;color:#3a2e05;padding:1.2mm 3.4mm;transform:rotate(-1deg);margin-bottom:3mm;align-self:flex-start}
-.tape.o{background:#ffd2c2;color:#6e2208}.tape.g{background:#cfe8c4;color:#1d4a19}
+.tape{display:inline-block;font-family:'Tenor';font-weight:400;font-size:7pt;letter-spacing:.12em;text-transform:uppercase;background:#bfe9ee;color:#00425C;padding:1.2mm 3.4mm;transform:rotate(-1deg);margin-bottom:3mm;align-self:flex-start}
+.tape.o{background:#d3e3ec;color:#1c5571}.tape.g{background:#cfe8c4;color:#1d4a19}
 h1{font-family:'Bricolage';font-weight:800;font-size:23pt;line-height:1.04;margin:0 0 2.5mm;letter-spacing:-.01em}
-h1 em{font-style:normal;color:#EC5C30}
+h1 em{font-style:normal;color:#1EA8B5}
 h2{font-family:'Bricolage';font-weight:800;font-size:13pt;margin:4.5mm 0 1.8mm;line-height:1.1}
 h3{font-size:10.2pt;font-weight:700;margin:0}
 p{margin:0 0 2mm}.lead{font-size:11pt;max-width:150mm;margin-bottom:3.5mm}
-.small{font-size:8.4pt}.dim{color:#4b636c}.mono{font-family:'Plex Mono'}
-.hand{font-family:'Caveat';font-weight:600;font-size:15pt;color:#b23a13;line-height:1.05}
-.cap{font-family:'Plex Mono';font-size:6.6pt;letter-spacing:.13em;text-transform:uppercase;color:#4b636c}
-sup{font-family:'Plex Mono';font-size:6.6pt;color:#0f7f8a;font-weight:600}
+.small{font-size:8.4pt}.dim{color:#4a6b7a}.mono{font-family:'Plex Mono'}
+.hand{font-family:'Caveat';font-weight:600;font-size:15pt;color:#237192;line-height:1.05}
+.cap{font-family:'Tenor';font-size:6.6pt;letter-spacing:.13em;text-transform:uppercase;color:#4a6b7a}
+sup{font-family:'Plex Mono';font-size:6.6pt;color:#237192;font-weight:600}
 table{width:100%%;border-collapse:collapse;background:#fff;font-size:9pt}
-th{font-family:'Plex Mono';font-weight:600;font-size:6.6pt;letter-spacing:.11em;text-transform:uppercase;text-align:left;color:#237192;border-bottom:1.2pt solid #0f2a33;padding:1.6mm 2mm;background:#eef4f3}
+th{font-family:'Tenor';font-weight:400;font-size:6.6pt;letter-spacing:.11em;text-transform:uppercase;text-align:left;color:#237192;border-bottom:1.2pt solid #00425C;padding:1.6mm 2mm;background:#eef4f3}
 td{border-bottom:.6pt solid #c5d3d3;padding:1.45mm 2mm;vertical-align:top}
 td.z{font-weight:700;background:#eef4f3;font-size:8.4pt;letter-spacing:.02em}
 td.c,th.c{text-align:center;width:11mm}
-.bx{display:inline-block;width:3.6mm;height:3.6mm;border:1pt solid #0f2a33;border-radius:.6mm;background:#fff;vertical-align:-.6mm}
-.card{background:#fff;border:1pt solid #0f2a33;border-radius:1.6mm;padding:3mm 3.6mm;box-shadow:1.2mm 1.2mm 0 rgba(15,42,51,.1);break-inside:avoid}
-.card.o{border-left:2mm solid #EC5C30}.card.g{border-left:2mm solid #5d9a52;background:#f6fbf3}
+.bx{display:inline-block;width:3.6mm;height:3.6mm;border:1pt solid #00425C;border-radius:.6mm;background:#fff;vertical-align:-.6mm}
+.card{background:#fff;border:1pt solid #00425C;border-radius:1.6mm;padding:3mm 3.6mm;box-shadow:1.2mm 1.2mm 0 rgba(0,66,92,.1);break-inside:avoid}
+.card.o{border-left:2mm solid #1EA8B5}.card.g{border-left:2mm solid #5d9a52;background:#f6fbf3}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
 .stack>*+*{margin-top:3mm}
 ol,ul{margin:0 0 2mm;padding-left:5mm}li{margin-bottom:1mm}
-.line{display:inline-block;border-bottom:.8pt solid #0f2a33;min-width:34mm;height:4.2mm;vertical-align:bottom}
+.line{display:inline-block;border-bottom:.8pt solid #00425C;min-width:34mm;height:4.2mm;vertical-align:bottom}
 .fields{display:flex;flex-wrap:wrap;gap:2mm 7mm;font-size:9pt;margin-bottom:3.5mm}
 .pills{display:flex;gap:1.5mm;margin:1.2mm 0}.pills span{font-family:'Plex Mono';font-size:6.6pt;border:.8pt solid #c5d3d3;border-radius:1mm;padding:.4mm 1.6mm;color:#8a9aa0;background:#fff}
-.pills span.y{border-color:#EC5C30;color:#b23a13;background:#fff3ee;font-weight:600}
-.lcd{white-space:nowrap;font-family:'Plex Mono';font-weight:600;background:#0a1d23;color:#ffb199;border-radius:1.4mm;padding:1.6mm 3.4mm;font-size:13pt;display:inline-block}
-.ft{margin-top:auto;border-top:1.2pt solid #0f2a33;padding-top:2mm;display:grid;grid-template-columns:1fr auto;gap:6mm;align-items:end}
-.ft .src{font-size:6.6pt;line-height:1.32;color:#4b636c}
+.pills span.y{border-color:#1EA8B5;color:#237192;background:#eef9fa;font-weight:600}
+.lcd{white-space:nowrap;font-family:'Plex Mono';font-weight:600;background:#00303f;color:#7fe3ee;border-radius:1.4mm;padding:1.6mm 3.4mm;font-size:13pt;display:inline-block}
+.ft{margin-top:auto;border-top:1.2pt solid #00425C;padding-top:2mm;display:grid;grid-template-columns:1fr auto;gap:6mm;align-items:end}
+.ft .src{font-size:6.6pt;line-height:1.32;color:#4a6b7a}
 .ft .sig{text-align:right;font-size:7.4pt;white-space:nowrap}.ft .sig b{font-size:8.6pt}
 .steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;display:grid;grid-template-columns:7mm 1fr;gap:2mm;margin-bottom:2mm}
-.steps li::before{content:counter(s);font-family:'Plex Mono';font-weight:600;font-size:8pt;background:#0f2a33;color:#fff;border-radius:1mm;height:5.2mm;display:flex;align-items:center;justify-content:center}
+.steps li::before{content:counter(s);font-family:'Plex Mono';font-weight:600;font-size:8pt;background:#00425C;color:#fff;border-radius:1mm;height:5.2mm;display:flex;align-items:center;justify-content:center}
 '''
 
 def cite(text):
@@ -125,7 +125,7 @@ def doc_handover(t):
         for id in ids:
             rows += f"<tr><td><b>{html.escape(tx(id,t)['n'])}</b></td><td>{html.escape(tx(id,t)['d'])}</td><td>{L(t,*DONE[id])}</td><td>{t['fq'][SP[id]['fq']]}</td><td class='c'>{BX}</td></tr>"
     xrows = ''
-    for name in EXTRA[t['lang']][:5]:
+    for name in EXTRA[t['lang']][:4]:
         xrows += f"<tr><td><b>{html.escape(name)}</b></td><td>{L(t,'Trapo apenas húmedo, de su propia zona. Seca al final.','A barely damp cloth from its own zone. Dry at the end.')}</td><td>{L(t,'Sin marcas de dedos y seco.','No finger marks, and dry.')}</td><td>{t['fq']['w']}</td><td class='c'>{BX}</td></tr>"
     thead = f"""<tr><th style="width:27mm">{L(t,'Punto','Spot')}</th><th>{L(t,'Qué hacer','What to do')}</th><th>{L(t,'Cómo se nota que quedó','How you can tell it is done')}</th><th style="width:19mm">{L(t,'Cada cuánto','How often')}</th><th class="c">{L(t,'Hecho','Done')}</th></tr>"""
     b = f'''<span class="tape">{L(t,'Laboratorio en casa · Hoja 01','Home Lab · Sheet 01')}</span>
@@ -194,10 +194,10 @@ def doc_zones(t):
 def round_scale(t):
     X = lambda v: 20 + v * 4.6
     s = '<svg viewBox="0 0 500 78" style="width:100%;margin:2mm 0">'
-    for v in range(0, 101, 5): s += f'<line x1="{X(v)}" y1="{30 if v%10 else 24}" x2="{X(v)}" y2="40" stroke="#0f2a33" stroke-width="{1 if v%10 else 1.6}"/>'
-    s += '<line x1="20" y1="40" x2="480" y2="40" stroke="#0f2a33" stroke-width="2"/>'
-    for v in (48, 61, 77, 89): s += f'<path d="M{X(v)} 43l-5 9h10z" fill="#0f7f8a"/><text x="{X(v)}" y="66" text-anchor="middle" font-family="Plex Mono" font-size="11" font-weight="600" fill="#0f7f8a">{v}%</text>'
-    s += f'<text x="20" y="66" text-anchor="middle" font-family="Plex Mono" font-size="9">0</text><text x="480" y="66" text-anchor="middle" font-family="Plex Mono" font-size="9">100</text><text x="20" y="14" font-family="Caveat" font-size="15" fill="#b23a13">{L(t,"marca aquí tu resultado ↓","mark your result here ↓")}</text></svg>'
+    for v in range(0, 101, 5): s += f'<line x1="{X(v)}" y1="{30 if v%10 else 24}" x2="{X(v)}" y2="40" stroke="#00425C" stroke-width="{1 if v%10 else 1.6}"/>'
+    s += '<line x1="20" y1="40" x2="480" y2="40" stroke="#00425C" stroke-width="2"/>'
+    for v in (48, 61, 77, 89): s += f'<path d="M{X(v)} 43l-5 9h10z" fill="#237192"/><text x="{X(v)}" y="66" text-anchor="middle" font-family="Plex Mono" font-size="11" font-weight="600" fill="#237192">{v}%</text>'
+    s += f'<text x="20" y="66" text-anchor="middle" font-family="Plex Mono" font-size="9">0</text><text x="480" y="66" text-anchor="middle" font-family="Plex Mono" font-size="9">100</text><text x="20" y="14" font-family="Caveat" font-size="15" fill="#237192">{L(t,"marca aquí tu resultado ↓","mark your result here ↓")}</text></svg>'
     return s
 def bench(t):
     return cite(L(t,'48% y 77%: 36 hospitales, antes y después de medir y dar retroalimentación al equipo [8]. 61% y 89%: hospitales de Iowa, al inicio y los 22 de 56 que completaron el programa [10]. Son referencias de hospitales. Sirven para ubicarte, no para calificarte.','48% and 77%: 36 hospitals, before and after measuring and giving the team feedback [8]. 61% and 89%: Iowa hospitals, at the start and the 22 of 56 that completed the program [10]. These are hospital benchmarks. They help you place yourself, not grade you.'))
@@ -253,10 +253,10 @@ def doc_audit(t):
 def doc_log(t):
     rows = ("<tr>" + "<td style='height:6.6mm'></td>"*6 + f"<td class='c'>{BX}</td></tr>") * 21
     X = lambda d: 34 + d * 14.6; Y = lambda v: 150 - v * 1.3
-    g = '<svg viewBox="0 0 500 172" style="width:100%;background:#fff;border:1pt solid #0f2a33;border-radius:1.6mm">'
+    g = '<svg viewBox="0 0 500 172" style="width:100%;background:#fff;border:1pt solid #00425C;border-radius:1.6mm">'
     for v in range(0, 101, 10): g += f'<line x1="34" y1="{Y(v)}" x2="486" y2="{Y(v)}" stroke="#c5d3d3" stroke-width=".6"/><text x="28" y="{Y(v)+3}" text-anchor="end" font-family="Plex Mono" font-size="7.5">{v}</text>'
     for d in range(1, 32): g += f'<line x1="{X(d-1)}" y1="{Y(0)}" x2="{X(d-1)}" y2="{Y(100)}" stroke="#e3e9e8" stroke-width=".5"/><text x="{X(d-1)}" y="162" text-anchor="middle" font-family="Plex Mono" font-size="6.5">{d}</text>'
-    for v, lab in ((48, '48%'), (77, '77%')): g += f'<line x1="34" y1="{Y(v)}" x2="486" y2="{Y(v)}" stroke="#0f7f8a" stroke-width="1" stroke-dasharray="4 3"/><text x="484" y="{Y(v)-3}" text-anchor="end" font-family="Plex Mono" font-size="7.5" font-weight="600" fill="#0f7f8a">{lab}</text>'
+    for v, lab in ((48, '48%'), (77, '77%')): g += f'<line x1="34" y1="{Y(v)}" x2="486" y2="{Y(v)}" stroke="#237192" stroke-width="1" stroke-dasharray="4 3"/><text x="484" y="{Y(v)-3}" text-anchor="end" font-family="Plex Mono" font-size="7.5" font-weight="600" fill="#237192">{lab}</text>'
     g += '</svg>'
     b = f'''<span class="tape">{L(t,'Laboratorio de campo · Hoja 02','Field Lab · Sheet 02')}</span>
 <h1>{L(t,'Bitácora <em>del mes</em>','The <em>monthly</em> log')}</h1>
