@@ -14,3 +14,11 @@ Notas para la siguiente corrida. El reporte de cada semana vive en el proyecto d
 
 ## Revisión antes de subir
 - index.html de cada sitio trae en sus datos las ligas de los dos mercados (products.json y business_links.json completos). La app fija el mercado por idioma (MK = "sa" en inglés, "mx" en español) y solo muestra el suyo. Una búsqueda literal de wayakit.mx en el sitio inglés da positivos que no se ven en pantalla. Revisar ligas mostradas, o pedir a Luisa que build.py filtre los datos por mercado.
+
+## Corrida del 4 dic 2026
+- wayakit.sa sin categorías: el sitemap es la vía barata. https://wayakit.sa/sitemap.xml es índice; los productos viven en /ar/sitemap-2.xml (trae ligas /ar y /en, 34 productos en inglés el 4 dic). Tres llamadas sin wait (índice, sitemap-1 de páginas y categorías, sitemap-2 de productos) y queda una para una ficha.
+- El 4 dic la tienda cambió el slug de todos los productos del laboratorio (mismo número p...). Actualicé los seis que aparecen en el sitemap. Home Cleaning Kit p76364144 NO aparece en el sitemap, pero su ficha abre, In Stock, y su canonical sigue siendo home-cleaning-kit-no-bleach-5-cleaners-wayakit: se queda igual. Si sigue fuera del sitemap la próxima corrida, leer su ficha otra vez.
+- Nombres de Arabia sin confirmar el 4 dic (no alcanzaron las llamadas): leer la próxima corrida las fichas de baby (p296131509, slug nuevo "baby-toy-disinfectant-spray-quick-dry") y pet (p1003016328), que son las que pudieron cambiar de uso declarado.
+- Ligas de fuentes y de empresas: revisadas con Apify web-fetch (unos 0.0015 USD por llamada) y Crossref en lote: https://api.crossref.org/works?filter=doi:A,doi:B (formats raw, unwrap). Todas OK el 4 dic.
+- business_links mx (hotel, fac, pet) apunta a wayakit.mx/pages/empresas, que es B2B pero en el dominio de Fátima. mx.wayakit.com no tiene páginas de hoteles, facility ni veterinarias. Va a Luisa, no se toca.
+- México: mismo catálogo de 18 productos; 14 presentaciones Refill 1 L agotadas (el Eliminador de olores ya tiene Refill).
