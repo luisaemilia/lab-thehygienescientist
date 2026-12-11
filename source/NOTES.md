@@ -22,3 +22,12 @@ Notas para la siguiente corrida. El reporte de cada semana vive en el proyecto d
 - Ligas de fuentes y de empresas: revisadas con Apify web-fetch (unos 0.0015 USD por llamada) y Crossref en lote: https://api.crossref.org/works?filter=doi:A,doi:B (formats raw, unwrap). Todas OK el 4 dic.
 - business_links mx (hotel, fac, pet) apunta a wayakit.mx/pages/empresas, que es B2B pero en el dominio de Fátima. mx.wayakit.com no tiene páginas de hoteles, facility ni veterinarias. Va a Luisa, no se toca.
 - México: mismo catálogo de 18 productos; 14 presentaciones Refill 1 L agotadas (el Eliminador de olores ya tiene Refill).
+
+## Corrida del 11 dic 2026
+- Tiendas: mismo método que el 4 dic. wayakit.mx bajó de 18 a 16 productos: salieron los dos paquetes de Cyber Week del eliminador (no estaban en el laboratorio). wayakit.sa: mismos 34 productos en el sitemap, mismas ligas. Home Cleaning Kit p76364144 sigue fuera del sitemap por segunda corrida, pero su ficha abre e In Stock: se queda. Fichas leídas hoy: kit, baby y pet; nombres y usos sin cambio. Todas las fichas de Salla muestran un "0" suelto junto al precio (parece del tema de la tienda, no del producto).
+- Refill 1 L agotado en 14 productos de México por tercera corrida, incluidos los dos del laboratorio; el producto sigue en venta en otras presentaciones, así que no cuenta como producto agotado.
+- Evidencia publicada: Raspa 2023 [18] en el punto bowl. Verificador independiente: MATCH en ES y EN (texto de PMC guardado en archivo y pasado al subagente; así no necesita WebFetch).
+- Los veredictos del 28 nov proponían [18], [19] y [20]. Ahora la siguiente llave libre es [19]: Moreno Montoya pasa a [19], Moreira da Silva a [20], Abdul Bari a [21].
+- En espera, no automático: Whitehead 2025 (Frontiers, lavadoras de casa) tiene autores de Reckitt y su discusión recomienda cloro y sanitizantes; no entra sin Luisa.
+- Hueco nuevo del Golfo: aire acondicionado y moho (8 menciones de Fátima en 7 días). Buscar fuente abierta revisada por pares para la próxima corrida.
+- Crossref por autor (query.author=Vaglenov) no trae artículo de aviones: [16] sigue como congreso.
