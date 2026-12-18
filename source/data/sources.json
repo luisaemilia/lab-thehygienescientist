@@ -111,5 +111,14 @@
    "Encuesta en línea en Italia: lo que los dueños dicen que hacen, no observado.",
    "Online survey in Italy: what owners report doing, not observed."
   ]
+ },
+ "19": {
+  "k": "j",
+  "t": "Snyder GM, Holyoak AD, Leary KE, Sullivan BF, Davis RB, Wright SB. Effectiveness of visual inspection compared with non-microbiologic methods to determine the thoroughness of post-discharge cleaning. Antimicrobial Resistance and Infection Control 2013;2:26.",
+  "u": "https://doi.org/10.1186/2047-2994-2-26",
+  "n": [
+   "Un hospital, 20 cuartos tras la limpieza al alta. Limpio por cultivo: 5 UFC o menos; por ATP: punto de corte de 250 RLU.",
+   "One hospital, 20 rooms after discharge cleaning. Clean by culture: 5 CFU or fewer; by ATP: cutoff of 250 RLU."
+  ]
  }
 }

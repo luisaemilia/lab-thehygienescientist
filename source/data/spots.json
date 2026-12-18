@@ -467,12 +467,12 @@
   "ok": 1,
   "es": {
    "n": "Tu punto de medición",
-   "f": "Con marcas fluorescentes invisibles, 36 hospitales pasaron de 48% a 77% de superficies limpiadas al medir y dar retroalimentación al equipo [8].",
+   "f": "Con marcas fluorescentes invisibles, 36 hospitales pasaron de 48% a 77% de superficies limpiadas al medir y dar retroalimentación al equipo [8]. En 20 cuartos de un hospital de Boston, las mismas 290 superficies dieron un porcentaje de limpio distinto con cada método: cultivo 72.1%, ATP 66.2%, vista 56.9% y marca fluorescente 49.3% [19].",
    "d": "Diez marcas antes del turno, luz UV al final. Abre la pestaña Ronda."
   },
   "en": {
    "n": "Your measuring point",
-   "f": "With invisible fluorescent marks, 36 hospitals went from 48% to 77% of surfaces cleaned once teams were measured and got feedback [8].",
+   "f": "With invisible fluorescent marks, 36 hospitals went from 48% to 77% of surfaces cleaned once teams were measured and got feedback [8]. In 20 rooms of a Boston hospital, the same 290 surfaces came out clean at a different rate with each method: culture 72.1%, ATP 66.2%, the eye 56.9% and fluorescent marks 49.3% [19].",
    "d": "Ten marks before the shift, UV light after. Open the Round tab."
   }
  },
