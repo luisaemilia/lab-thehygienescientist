@@ -552,12 +552,12 @@
   "min": 1,
   "es": {
    "n": "Manijas y pestillos",
-   "f": "Dato de hospitales: las manijas de puertas se limpiaron menos de 30% de las veces [17].",
+   "f": "Dato de hospitales: las manijas de puertas se limpiaron menos de 30% de las veces [17]. En 11 hospitales veterinarios de primer contacto para mascotas pequeñas en Estados Unidos, 58.3% de las 36 muestras con Staphylococcus pseudintermedius resistente a meticilina (MRSP) salieron de superficies que se tocan sobre todo con las manos, por ejemplo manijas; la diferencia con las superficies del animal no fue significativa. En el cuestionario, 25% de las respuestas dijo que esas superficies se desinfectaban a diario, contra 90% para lo que toca el animal [20].",
    "d": "Marcas UV en pestillos de jaulas y manijas."
   },
   "en": {
    "n": "Handles and latches",
-   "f": "Hospital data: door knobs were cleaned less than 30% of the time [17].",
+   "f": "Hospital data: door knobs were cleaned less than 30% of the time [17]. In 11 US small animal primary care veterinary hospitals, 58.3% of the 36 samples with methicillin resistant Staphylococcus pseudintermedius (MRSP) came from surfaces touched mainly by hands, for example handles; the difference from animal contact surfaces was not significant. In the survey, 25% of responses said those surfaces were disinfected daily, against 90% for what the animal touches [20].",
    "d": "UV marks on kennel latches and handles."
   }
  }

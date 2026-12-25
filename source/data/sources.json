@@ -120,5 +120,14 @@
    "Un hospital, 20 cuartos tras la limpieza al alta. Limpio por cultivo: 5 UFC o menos; por ATP: punto de corte de 250 RLU.",
    "One hospital, 20 rooms after discharge cleaning. Clean by culture: 5 CFU or fewer; by ATP: cutoff of 250 RLU."
   ]
+ },
+ "20": {
+  "k": "j",
+  "t": "Perkins AV, Sellon DC, Gay JM, Lofgren ET, Moore DA, Jones LP, Davis MA. Prevalence of methicillin-resistant Staphylococcus pseudintermedius on hand-contact and animal-contact surfaces in companion animal community hospitals. Canadian Veterinary Journal 2020;61(6):613.",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7238483/",
+  "n": [
+   "11 hospitales de primer contacto en Washington e Idaho, julio 2016 a enero 2017. P 0.38 compara las muestras positivas de manos contra las del animal. La brecha de desinfección diaria sí fue significativa (P menor a 0.001); la respondió una persona de cada hospital.",
+   "11 primary care hospitals in Washington and Idaho, July 2016 to January 2017. P 0.38 compares positive samples from hand and animal contact surfaces. The daily disinfection gap was significant (P under 0.001); it was reported by one person per hospital."
+  ]
  }
 }
